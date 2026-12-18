@@ -1,0 +1,10 @@
+{
+  "servings": 4,
+  "scale_to": 8,
+  "prep_min": 20,
+  "cook_min": 35,
+  "rest_min": 10,
+  "ingredients": 9,
+  "steps": 6,
+  "difficulty": "medium"
+}
